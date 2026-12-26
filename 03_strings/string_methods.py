@@ -1,140 +1,86 @@
 
-# Python Conditional Statements - Programming Practice
+# Python String Methods
 
-# 1. Check whether a person is eligible to vote.
+# Declaring string variables
+firstname = "Harshitha"
+lastname = "Veeravalli"
+nickname = "harshi"
 
-age = 18
+# 1. String Concatenation
+print(firstname + " " + lastname)
 
-if age >= 18:
-    print("Eligible to Vote")
-else:
-    print("Not Eligible to Vote")
+# Using f-string formatting
+print(f"My name is {firstname} {lastname}")
 
+# 2. Checking String Presence
+print("Harshi" in firstname)
+print("xyz" not in firstname)
 
-# 2. Check whether a number is divisible by 5 and 11.
+# 3. Case Conversion
 
-num = 55
+# Convert string to lowercase
+print(firstname.lower())
 
-if num % 5 == 0 and num % 11 == 0:
-    print("Divisible by both 5 and 11")
-else:
-    print("Not divisible by both 5 and 11")
+# Convert string to uppercase
+print(firstname.upper())
 
+# Capitalize the first character
+print(nickname.capitalize())
 
-# 3. Check whether a year is a leap year.
-# A leap year is divisible by 400 OR divisible by 4 but not by 100.
+# Convert first character of each word to uppercase
+print("python programming".title())
 
-year = 2000
+# 4. Removing Extra Spaces
 
-if year % 400 == 0 or (year % 4 == 0 and year % 100 != 0):
-    print("Leap Year")
-else:
-    print("Not a Leap Year")
+new_string = "    Harshi    "
 
+# Remove spaces from both sides
+print(new_string.strip())
 
-# 4. Grade calculation based on marks.
+# Remove spaces from the left side
+print(new_string.lstrip())
 
-marks = 75
+# Remove spaces from the right side
+print(new_string.rstrip())
 
-if marks < 0 or marks > 100:
-    print("Invalid Marks")
-elif marks >= 90:
-    print("Grade: A+")
-elif marks >= 80:
-    print("Grade: A")
-elif marks >= 70:
-    print("Grade: B")
-elif marks >= 60:
-    print("Grade: C")
-elif marks >= 50:
-    print("Grade: D")
-elif marks >= 35:
-    print("Grade: E")
-else:
-    print("Grade: F")
+# 5. Splitting a String
+# split() converts a string into a list
 
+message = "Python is easy to learn"
+print(message.split())
 
-# 5. Check whether a character is a vowel or consonant.
+# Split using a specific separator
+data = "Harshitha,QA,Python"
+print(data.split(","))
 
-vowels = ['a', 'e', 'i', 'o', 'u']
-char = 'C'
+# 6. Joining Strings
+words = ["Python", "is", "interesting"]
+print(" ".join(words))
 
-if len(char) != 1 or not char.isalpha():
-    print("Invalid Character")
-elif char.lower() in vowels:
-    print("Vowel")
-else:
-    print("Consonant")
+# 7. Replacing Characters or Substrings
+text = "I like Java"
+print(text.replace("Java", "Python"))
 
+# 8. Finding a Substring
+language = "Python Programming"
+print(language.find("Program"))
+print(language.find("Java"))  # Returns -1 if not found
 
-# 6. Check whether a person is eligible for a job
-# based on age and experience.
-# Assumption: Minimum age is 21 and experience is 2 years.
+# 9. Counting Occurrences
+sample = "banana"
+print(sample.count("a"))
 
-age = 35
-experience = 3
+# 10. Checking String Properties
 
-if age >= 21 and experience >= 2:
-    print("Eligible for the Job")
-else:
-    print("Not Eligible for the Job")
+print("Python".isalpha())       # Only alphabets
+print("12345".isdigit())        # Only digits
+print("Python123".isalnum())    # Alphabets and numbers
+print("   ".isspace())          # Only whitespace
 
+# 11. Checking Start and End of a String
 
-# 7. Simple calculator using conditional statements.
+email = "harshi@gmail.com"
 
-num1 = 10
-num2 = 20
-operation = '*'
+print(email.startswith("harshi"))
+print(email.endswith(".com"))
 
-if operation == '+':
-    print("Result:", num1 + num2)
-elif operation == '-':
-    print("Result:", num1 - num2)
-elif operation == '*':
-    print("Result:", num1 * num2)
-elif operation == '/':
-    if num2 != 0:
-        print("Result:", num1 / num2)
-    else:
-        print("Cannot divide by zero")
-else:
-    print("Invalid Operator")
-
-
-# 8. Login validation using username and password.
-
-username = "john"
-password = "john@123"
-
-if username == "john" and password == "john@123":
-    print("Login Successful")
-else:
-    print("Login Failed")
-
-
-# 9. Check whether a number is between a given range.
-
-number = 50
-
-if 0 < number < 100:
-    print("Number is within the range")
-else:
-    print("Number is outside the range")
-
-
-# 10. Validate HTTP status codes.
-
-status_code = 400
-
-if status_code == 200:
-    print("OK")
-elif status_code == 400:
-    print("Bad Request")
-elif status_code == 401:
-    print("Unauthorized")
-elif status_code == 404:
-    print("Not Found")
-elif status_code == 500:
-    print("Internal Server Error")
-else:
-    print("Unknown or Unsupported Status Code")

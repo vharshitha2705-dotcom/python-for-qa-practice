@@ -31,6 +31,15 @@ python-for-qa-practice/
 │   ├── conditional_statements.py
 │   └── conditional_practice.py
 │
+├── 05_loops/
+│   ├── for_loop.py
+│   ├── while_loop.py
+│   └── loop_practice.py
+│
+├── 06_functions/
+│   ├── function_declarations.py
+│   └── function_practice.py
+│
 └── README.md
 ```
 
@@ -88,6 +97,28 @@ python-for-qa-practice/
 - Largest of two and three numbers
 - Positive, negative, or zero
 - Practical conditional programming exercises
+
+### 07. Loops
+- for loops
+- while loops
+- Using `range()`
+- Iterating through strings and lists
+- Nested loops
+- break and continue statements
+- Loop else statements
+- Practical programming exercises
+- Number and string manipulation using loops
+
+### 08. Functions
+- Function declaration and function calls
+- Parameters and arguments
+- Functions with and without return statements
+- Functions with multiple parameters
+- Default parameters
+- Conditional logic inside functions
+- Using loops inside functions
+- Practical programming exercises
+- QA-oriented functions for HTTP status validation, response-time validation and test-result summaries
 
 ## 🛠️ Tools Used
 
