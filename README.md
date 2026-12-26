@@ -23,6 +23,14 @@ python-for-qa-practice/
 │   ├── type_checking.py
 │   └── type_conversion.py
 │
+├── 03_strings/
+│   ├── string_methods.py
+│   └── string_slicing.py
+│
+├── 04_conditional_statements/
+│   ├── conditional_statements.py
+│   └── conditional_practice.py
+│
 └── README.md
 ```
 
@@ -59,6 +67,28 @@ python-for-qa-practice/
 - Integer to Boolean
 - Implicit and explicit type conversion
 
+### 05. Python Strings
+- String concatenation
+- String formatting using f-strings
+- String indexing and slicing
+- Positive and negative indexing
+- String methods
+- String validation methods
+- String searching and replacement
+- String splitting and joining
+
+### 06. Conditional Statements
+- if statement
+- if-else statement
+- if-elif-else statement
+- Nested if statements
+- Comparison operators
+- Logical operators: and, or, not
+- Even or odd number
+- Largest of two and three numbers
+- Positive, negative, or zero
+- Practical conditional programming exercises
+
 ## 🛠️ Tools Used
 
 - Python
@@ -68,7 +98,6 @@ python-for-qa-practice/
 
 ## 🚀 Future Learning Goals
 
-- Conditional statements
 - Loops
 - Functions
 - Object-Oriented Programming (OOP)
