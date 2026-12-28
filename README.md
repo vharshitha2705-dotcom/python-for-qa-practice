@@ -39,7 +39,8 @@ python-for-qa-practice/
 ├── 06_functions/
 │   ├── function_declarations.py
 │   └── function_practice.py
-│
+│   └── advanced_functions.py
+|
 └── README.md
 ```
 
@@ -118,6 +119,11 @@ python-for-qa-practice/
 - Conditional logic inside functions
 - Using loops inside functions
 - Practical programming exercises
+- Positional and keyword arguments
+- Variable-length arguments using *args and **kwargs
+- Local and global variable scope
+- Lambda functions
+- Recursive functions
 - QA-oriented functions for HTTP status validation, response-time validation and test-result summaries
 
 ## 🛠️ Tools Used
@@ -129,8 +135,8 @@ python-for-qa-practice/
 
 ## 🚀 Future Learning Goals
 
-- Loops
-- Functions
+- Python Collections (Lists, Tuples, Dictionaries and Sets)
+- Collection Comprehensions
 - Object-Oriented Programming (OOP)
 - Exception Handling
 - File Handling
@@ -138,6 +144,7 @@ python-for-qa-practice/
 - Pytest
 - Python API Testing
 - AI/LLM Testing using DeepEval
+
 
 ## 👩‍💻 About
 
