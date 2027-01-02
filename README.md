@@ -41,6 +41,21 @@ python-for-qa-practice/
 │   └── function_practice.py
 │   └── advanced_functions.py
 |
+├── 07_collections/
+│   ├── lists.py
+│   ├── list_methods.py
+│   ├── nested_lists.py
+│   ├── tuples.py
+│   ├── dictionaries.py
+│   ├── sets.py
+│   └── collection_comprehensions.py
+│
+├── 08_exception_handling/
+│   ├── exception_handling_basics.py
+│   ├── multiple_exceptions.py
+│   ├── else_and_finally.py
+│   └── raising_exceptions.py
+│
 └── README.md
 ```
 
@@ -135,12 +150,10 @@ python-for-qa-practice/
 
 ## 🚀 Future Learning Goals
 
-- Python Collections (Lists, Tuples, Dictionaries and Sets)
-- Collection Comprehensions
-- Object-Oriented Programming (OOP)
-- Exception Handling
 - File Handling
 - JSON Handling
+- Object-Oriented Programming (OOP)
+- Python Modules and Packages
 - Pytest
 - Python API Testing
 - AI/LLM Testing using DeepEval
